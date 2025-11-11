@@ -1,0 +1,17 @@
+version: "2"
+linters:
+  enable:
+    - errorlint # %w wrapping and errors.Is/As instead of == and type assertions
+    - misspell
+    - revive
+formatters:
+  enable:
+    - gofumpt
+    - goimports
+  settings:
+    gofumpt:
+      extra:
+        group-params: true
+    goimports:
+      local-prefixes:
+        - github.com/dimchansky/wwruns-go
