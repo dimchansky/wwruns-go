@@ -6,7 +6,9 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
-First release candidate for v0.1.0.
+## [0.1.0] - 2026-11-26
+
+First release.
 
 ### Added
 
@@ -24,4 +26,5 @@ First release candidate for v0.1.0.
 - Validation against brute force, an independent big-integer reference, Swed & Eisenhart (1943)
   Table II, the NIST e-Handbook, and values published by Octave, SPSS and Julia.
 
-[Unreleased]: https://github.com/dimchansky/wwruns-go/commits/main
+[Unreleased]: https://github.com/dimchansky/wwruns-go/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/dimchansky/wwruns-go/releases/tag/v0.1.0
